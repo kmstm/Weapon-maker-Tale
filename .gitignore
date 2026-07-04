@@ -6,12 +6,50 @@
 **/[Bb]uilds/
 **/[Ll]ogs/
 **/[Uu]ser[Ss]ettings/
+.utmp/
+*.log
 
-# Visual Studio / Rider / IDE files
+# Unity generated assets and caches
+*.blend1
+*.blend1.meta
+[Mm]emoryCaptures/
+[Rr]ecordings/
+[Cc]rash[Rr]eports/
+ExportedObj/
+InitTestScene*.unity*
+mono_crash.*
+sysinfo.txt
+*.stackdump
+
+# Unity packages and build outputs
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+*.app
+crashlytics-build.properties
+
+# Addressables and generated Unity data
+**/[Ss]erver[Dd]ata/
+**/[Aa]ssets/[Ss]treaming[Aa]ssets/aa*
+**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/link.xml*
+**/[Aa]ssets/[Aa]ddressables_[Tt]emp*
+**/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+**/[Aa]ssets/[Uu]nity.[Vv]isual[Ss]cripting.[Gg]enerated/
+**/[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+**/[Aa]ssets/[Ss]cene[Dd]ependency[Cc]ache*
+
+# IDE and generated project files
 .vs/
 .idea/
+.gradle/
+.consulo/
 *.csproj
+*.unityproj
 *.sln
+*.slnx
+*.suo
+*.tmp
 *.user
 *.userprefs
 *.pidb
@@ -21,12 +59,10 @@
 *.mdb
 *.opendb
 *.VC.db
-
-# Unity crash and memory captures
-sysinfo.txt
-*.stackdump
-[Cc]rash[Rr]eports/
-[Mm]emoryCaptures/
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+*.DotSettings.user
 
 # OS files
 .DS_Store
