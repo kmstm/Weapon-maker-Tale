@@ -8,6 +8,7 @@ namespace BlacksmithStory.UI
     public class BlacksmithCycleUI : MonoBehaviour
     {
         [Header("Panel")]
+        [SerializeField] private bool showOnScreen;
         [SerializeField] private Vector2 panelSize = new Vector2(760f, 620f);
         [SerializeField] private float stageButtonHeight = 34f;
 
@@ -38,6 +39,11 @@ namespace BlacksmithStory.UI
 
         private void OnGUI()
         {
+            if (!showOnScreen)
+            {
+                return;
+            }
+
             if (commissionManager == null || cycleManager == null || recordManager == null)
             {
                 return;

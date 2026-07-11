@@ -1,6 +1,7 @@
 using BlacksmithStory.Managers;
 using BlacksmithStory.UI;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 namespace BlacksmithStory.Bootstrap
 {
@@ -9,6 +10,11 @@ namespace BlacksmithStory.Bootstrap
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
         private static void EnsureRuntime()
         {
+            if (SceneManager.GetActiveScene().name == "Maker_Test")
+            {
+                return;
+            }
+
             if (FindFirstObjectByType<BlacksmithCycleUI>() != null)
             {
                 return;
